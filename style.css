@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.counter-box {
+    display: inline-block;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+#count {
+    font-size: 40px;
+    margin: 20px;
+    display: inline-block;
+    width: 50px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#clearBtn {
+    display: none;
+}
+
+#error {
+    color: red;
+    display: none;
+    margin-top: 10px;
+}
